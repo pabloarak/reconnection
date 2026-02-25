@@ -1,0 +1,11 @@
+# Game source
+/game-source/
+
+# Python environments
+.venv/
+__pycache__/
+*.pyc
+
+# Config and keys
+.env
+.cursor/
