@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Polyester Fast-Fashion Shirt",
+    "category": "Textile",
+    "toxic_level": 4,
+    "weight_kg": 0.2,
+    "description": "A synthetic garment that sheds microplastics with every movement. Cheaply made and difficult to recycle due to blended fibers."
+  },
+  {
+    "name": "Worn Denim Jeans",
+    "category": "Textile",
+    "toxic_level": 2,
+    "weight_kg": 0.8,
+    "description": "Heavy cotton treated with synthetic indigo dyes. While partially biodegradable, the metal rivets and polyester stitching remain."
+  },
+  {
+    "name": "Stain-Treated Synthetic Carpet",
+    "category": "Textile",
+    "toxic_level": 6,
+    "weight_kg": 5.5,
+    "description": "Heavy flooring material treated with PFAS 'forever chemicals' to resist stains, making it a permanent toxic environmental burden."
+  },
+  {
+    "name": "PET Water Bottle",
+    "category": "Plastic",
+    "toxic_level": 3,
+    "weight_kg": 0.05,
+    "description": "A ubiquitous single-use container. While recyclable, it often ends up in waterways, breaking down into microplastics over centuries."
+  },
+  {
+    "name": "Ghost Fishing Net",
+    "category": "Plastic",
+    "toxic_level": 7,
+    "weight_kg": 12.0,
+    "description": "Abandoned nylon netting that continues to trap marine life while slowly degrading into the ocean floor, releasing toxins."
+  },
+  {
+    "name": "Styrofoam Cooler Box",
+    "category": "Plastic",
+    "toxic_level": 5,
+    "weight_kg": 0.4,
+    "description": "Fragile expanded polystyrene that shatters into thousands of non-biodegradable beads, often mistaken for food by wildlife."
+  },
+  {
+    "name": "Crushed Aluminum Can",
+    "category": "Metal",
+    "toxic_level": 1,
+    "weight_kg": 0.02,
+    "description": "Highly recyclable but frequently discarded. It represents a lost opportunity for energy-efficient reclamation and resource circularity."
+  },
+  {
+    "name": "Rusted Steel Beam Section",
+    "category": "Metal",
+    "toxic_level": 2,
+    "weight_kg": 25.0,
+    "description": "Structural debris from a collapsed era. Heavy and cumbersome, but valuable as scrap metal if processed correctly."
+  },
+  {
+    "name": "Industrial Lead Pipe Segment",
+    "category": "Metal",
+    "toxic_level": 9,
+    "weight_kg": 8.5,
+    "description": "A heavy, corroded pipe that leaches neurotoxic lead into the soil and groundwater systems, causing long-term ecological damage."
+  },
+  {
+    "name": "Broken Soda Bottle",
+    "category": "Glass",
+    "toxic_level": 2,
+    "weight_kg": 0.3,
+    "description": "Sharp shards of silica glass. While chemically inert, it poses a physical hazard to flora and fauna for thousands of years."
+  },
+  {
+    "name": "Laminated Car Windshield",
+    "category": "Glass",
+    "toxic_level": 4,
+    "weight_kg": 11.0,
+    "description": "A composite of glass and PVB plastic. The bonding makes it nearly impossible to recycle using standard glass melting methods."
+  },
+  {
+    "name": "Disused Fiberglass Insulation",
+    "category": "Glass",
+    "toxic_level": 5,
+    "weight_kg": 2.0,
+    "description": "Fibrous glass wool that causes respiratory irritation. It traps pollutants in landfills and does not decompose."
+  },
+  {
+    "name": "Corroded Lead-Acid Battery",
+    "category": "E-Waste",
+    "toxic_level": 10,
+    "weight_kg": 15.0,
+    "description": "A heavy power cell leaking sulfuric acid and lead. A critical biohazard requiring immediate specialized containment."
+  },
+  {
+    "name": "Discarded Smartphone",
+    "category": "E-Waste",
+    "toxic_level": 7,
+    "weight_kg": 0.18,
+    "description": "Contains a cocktail of rare earth minerals and a volatile lithium-ion battery. A dense source of toxic heavy metals."
+  },
+  {
+    "name": "Legacy CRT Monitor",
+    "category": "E-Waste",
+    "toxic_level": 8,
+    "weight_kg": 18.0,
+    "description": "An old vacuum tube display containing several pounds of lead in the glass to shield against X-rays, posing a risk when broken."
+  }
+]
