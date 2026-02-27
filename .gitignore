@@ -1,11 +1,14 @@
-# Game source
-/game-source/
-
-# Python environments
+# Python & Environments
 .venv/
 __pycache__/
 *.pyc
-
-# Config and keys
 .env
-.cursor/
+
+# Godot Specific
+.godot/
+*.translation
+export_presets.cfg
+
+# OS Specific
+.DS_Store
+Thumbs.db
